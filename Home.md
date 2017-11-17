@@ -1,7 +1,7 @@
 Welcome to the peachbook-api wiki!
 
 Spring Cloud.
-- Config Server
+- Config Server - http://blog.leekyoungil.com/?p=352
 
 - Scala / Java 9 ?
 
